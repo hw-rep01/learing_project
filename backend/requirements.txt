@@ -1,0 +1,15 @@
+# Backend dependency pins – keep in sync with backend/Dockerfile.
+fastapi==0.116.1
+uvicorn[standard]==0.35.0
+sqlalchemy==2.1.9
+pydantic==2.11.7
+pydantic-settings==2.10.1
+email-validator==2.2.0
+python-jose[cryptography]==3.5.0
+passlib==1.9.5
+bcrypt==4.0.1
+python-multipart==0.0.20
+httpx==0.28.1
+pypdf==5.1.0
+python-docx==1.1.2
+pytest==9.2.0
